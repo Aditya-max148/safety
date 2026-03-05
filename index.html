@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>SafeUp AI Safety Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- TEAM POPUP -->
+
+<div id="popup" class="popup">
+
+<div class="popup-box">
+
+<h2>Team Gsquad</h2>
+
+<p>
+This is a prototype demonstration of SafeUp.
+Some features are simulated and not fully functional.
+Please consider the PPT for full system explanation.
+</p>
+
+<button onclick="closePopup()">Enter Dashboard</button>
+
+</div>
+
+</div>
+
+<header>
+
+<h1>SafeUp AI Safety System</h1>
+
+<nav>
+
+<a href="index.html">Dashboard</a>
+<a href="report.html">Report Incident</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<!-- MAP -->
+
+<section class="panel">
+
+<h2>City Safety Map (Nagpur)</h2>
+
+<div class="map">
+
+<iframe
+width="100%"
+height="420"
+src="https://maps.google.com/maps?q=Nagpur&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</section>
+
+<!-- ROUTE DETECTION -->
+
+<section class="panel">
+
+<h2>AI Route Safety Detection</h2>
+
+<div class="route-box">
+
+<input type="text" placeholder="Start Location">
+
+<input type="text" placeholder="Destination">
+
+<button onclick="detectRoute()">Check Route Safety</button>
+
+<div id="routeResult"></div>
+
+</div>
+
+</section>
+
+<!-- ALERT FEED -->
+
+<section class="panel">
+
+<h2>Live Safety Alerts</h2>
+
+<ul id="alertList">
+
+<li>⚠ Suspicious Activity - Sitabuldi</li>
+<li>⚠ Accident - Dharampeth</li>
+<li>⚠ Robbery - Itwari</li>
+
+</ul>
+
+<button onclick="addRandomAlert()">Generate AI Alert</button>
+
+</section>
+
+<!-- ANALYTICS -->
+
+<section class="panel">
+
+<h2>Safety Analytics</h2>
+
+<div class="stats">
+
+<div class="card">
+<h3>24</h3>
+<p>Incidents Today</p>
+</div>
+
+<div class="card">
+<h3>12</h3>
+<p>High Risk Areas</p>
+</div>
+
+<div class="card">
+<h3>320</h3>
+<p>Reports This Month</p>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>SafeUp AI Platform | Hackathon Prototype</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

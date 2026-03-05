@@ -1,0 +1,337 @@
+/* GENERAL PAGE STYLE */
+
+body{
+
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+background: radial-gradient(circle at top,#0b0417,#020106);
+
+color:white;
+
+animation:fadein 1s ease;
+
+}
+
+@keyframes fadein{
+
+from{opacity:0;}
+to{opacity:1;}
+
+}
+
+/* HEADER */
+
+header{
+
+padding:20px;
+
+text-align:center;
+
+background:rgba(0,0,0,0.4);
+
+backdrop-filter:blur(10px);
+
+border-bottom:1px solid rgba(255,255,255,0.1);
+
+}
+
+/* NAVIGATION */
+
+nav a{
+
+color:#b794ff;
+
+margin:15px;
+
+text-decoration:none;
+
+font-weight:500;
+
+transition:0.3s;
+
+}
+
+nav a:hover{
+
+color:white;
+
+}
+
+/* MAIN CONTAINER */
+
+.container{
+
+width:90%;
+
+margin:auto;
+
+margin-top:30px;
+
+}
+
+/* DASHBOARD PANELS */
+
+.panel{
+
+background:rgba(255,255,255,0.04);
+
+border:1px solid rgba(155,120,255,0.3);
+
+border-radius:16px;
+
+padding:25px;
+
+margin-bottom:25px;
+
+backdrop-filter:blur(10px);
+
+box-shadow:0 0 25px rgba(123,82,255,0.2);
+
+}
+
+/* MAP */
+
+.map iframe{
+
+border-radius:12px;
+
+}
+
+/* STATS CARDS */
+
+.stats{
+
+display:flex;
+
+gap:20px;
+
+}
+
+.card{
+
+flex:1;
+
+background:rgba(255,255,255,0.05);
+
+border-radius:12px;
+
+padding:20px;
+
+text-align:center;
+
+border:1px solid rgba(155,120,255,0.2);
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 0 20px rgba(140,100,255,0.5);
+
+}
+
+.card h3{
+
+font-size:32px;
+
+color:#a78bfa;
+
+}
+
+/* ALERT LIST */
+
+ul{
+
+list-style:none;
+
+padding:0;
+
+}
+
+li{
+
+padding:12px;
+
+border-bottom:1px solid rgba(255,255,255,0.1);
+
+}
+
+/* BUTTONS */
+
+button{
+
+background:linear-gradient(135deg,#7c3aed,#a78bfa);
+
+border:none;
+
+padding:12px 25px;
+
+border-radius:10px;
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 15px rgba(160,120,255,0.8);
+
+}
+
+/* FORM INPUTS */
+
+input,select,textarea{
+
+width:100%;
+
+padding:12px;
+
+margin-top:8px;
+
+margin-bottom:15px;
+
+border-radius:8px;
+
+border:1px solid rgba(255,255,255,0.1);
+
+background:rgba(255,255,255,0.05);
+
+color:white;
+
+}
+
+/* ROUTE RESULT TEXT */
+
+#routeResult{
+
+margin-top:10px;
+
+font-weight:bold;
+
+color:#a78bfa;
+
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:20px;
+
+color:#9ca3af;
+
+}
+
+/* POPUP SCREEN */
+
+.popup{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#020106;
+
+z-index:9999;
+
+}
+
+/* POPUP CARD */
+
+.popup-box{
+
+width:420px;
+
+padding:40px;
+
+text-align:center;
+
+border-radius:20px;
+
+background:rgba(10,5,20,0.95);
+
+border:1px solid rgba(155,120,255,0.5);
+
+box-shadow:
+
+0 0 25px rgba(123,82,255,0.7),
+
+0 0 90px rgba(123,82,255,0.3);
+
+}
+
+/* POPUP TITLE */
+
+.popup-box h2{
+
+color:#8b5cf6;
+
+font-size:34px;
+
+margin-bottom:20px;
+
+}
+
+/* POPUP TEXT */
+
+.popup-box p{
+
+color:#d1d5db;
+
+line-height:1.6;
+
+margin-bottom:30px;
+
+}
+
+/* POPUP BUTTON */
+
+.popup-box button{
+
+background:linear-gradient(135deg,#7c3aed,#a78bfa);
+
+padding:12px 28px;
+
+border:none;
+
+border-radius:12px;
+
+font-weight:600;
+
+cursor:pointer;
+
+}
+
+.popup-box button:hover{
+
+transform:scale(1.05);
+
+box-shadow:0 0 20px rgba(160,120,255,0.9);
+
+}
